@@ -5,7 +5,7 @@ This repository establishes the foundational framework for **Large Notion Models
 
 While current AI architectures rely on brute-force statistical prediction constrained by binary logic (Bits/Qubits), the **LNM paradigm** introduces a biomimetic and native ternary framework (**Trit/Qutrit I-F-E**) modeled after natural languages and cell biology.
 
-- **Author:** [Votre Nom / Nom de l'Équipe]
+- **Author:** [Dr KOUAMÉ Kan Frédéric, Université Alassane Ouattara]
 - **Date of Concept Formalization:** August 2026
 - **Keywords:** Large Notion Models (LNM), Qutrit I-F-E, Antoine Culioli, Hilbert Space, Cell Membrane Biophysics, Nernst Linguistic Potential.
 
